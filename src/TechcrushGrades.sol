@@ -23,7 +23,7 @@ contract TechcrushGrades is TechcrushActors {
     }
 
     // STUDENT MAPPING
-    mapping(address => Student) public studentFiles;
+    mapping(address => Student) private studentFiles;
 
     // FUNCTION 1: CREATE STUDENT
     function createStudent(
